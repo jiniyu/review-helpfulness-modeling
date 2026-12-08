@@ -1,0 +1,96 @@
+{
+  "funnel": {
+    "total": 359540,
+    "voted": 95675,
+    "ge2": 48077,
+    "cand": 39094,
+    "gold": 19156,
+    "pos_rate_cand": 0.472,
+    "pos_rate_gold": 0.4632
+  },
+  "table1": [
+    {
+      "K": 1,
+      "neg": 2.72,
+      "pos": 79.13,
+      "mid": 18.15
+    },
+    {
+      "K": 2,
+      "neg": 0.51,
+      "pos": 79.9,
+      "mid": 19.59
+    },
+    {
+      "K": 5,
+      "neg": 0.1,
+      "pos": 95.92,
+      "mid": 3.98
+    },
+    {
+      "K": 10,
+      "neg": 0.01,
+      "pos": 98.97,
+      "mid": 1.02
+    },
+    {
+      "K": 20,
+      "neg": 0.0,
+      "pos": 99.67,
+      "mid": 0.33
+    },
+    {
+      "K": 50,
+      "neg": 0.0,
+      "pos": 99.96,
+      "mid": 0.04
+    }
+  ],
+  "p_global": 0.8353,
+  "single_auc": {
+    "char_len": 0.5712,
+    "sqrt_char_len": 0.5712,
+    "log_char_len": 0.5712,
+    "word_len": 0.5711,
+    "title_char_len": 0.5325,
+    "content_word_cnt": 0.5658,
+    "info_density": 0.5533,
+    "sent_cnt": 0.5431,
+    "avg_sent_len": 0.5584,
+    "digit_cnt": 0.5348,
+    "has_question": 0.5071,
+    "exclaim_cnt": 0.5071,
+    "title_body_overlap": 0.5329,
+    "aspect_hit_cnt": 0.5339,
+    "aspect_word_cnt": 0.536,
+    "concrete_word_cnt": 0.5192,
+    "sent_polarity": 0.5349,
+    "pos_word_cnt": 0.5254,
+    "neg_word_cnt": 0.508,
+    "sent_strength": 0.5266,
+    "sent_ambivalence": 0.5165,
+    "star": 0.5394,
+    "rating_dev": 0.6117,
+    "rating_dev_abs": 0.5926,
+    "is_extreme_rating": 0.5075,
+    "log_price": 0.7088,
+    "log_prod_review_cnt": 0.6817,
+    "prod_avg_star": 0.601,
+    "review_rank_pct": 0.5876,
+    "prev_gap_days": 0.6534,
+    "days_since_pub": 0.6397,
+    "pub_year": 0.5926,
+    "pub_month": 0.5501,
+    "pub_quarter": 0.5344,
+    "is_weekend": 0.5014
+  },
+  "within_corr": {
+    "days_since_pub": -0.18,
+    "log_price": null,
+    "log_prod_review_cnt": null,
+    "rating_dev": 0.053,
+    "prev_gap_days": 0.134
+  },
+  "content_single_mean": 0.5429,
+  "context_single_mean": 0.6051
+}

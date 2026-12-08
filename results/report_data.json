@@ -1,0 +1,108 @@
+{
+  "base_rate": 0.4631969095844644,
+  "n_gold": 19156,
+  "n_cand": 39094,
+  "feat_y": {
+    "char_len": {
+      "rho": 0.096,
+      "buckets": 8,
+      "n": 19156
+    },
+    "info_density": {
+      "rho": 0.012,
+      "buckets": 8,
+      "n": 19156
+    },
+    "aspect_hit_cnt": {
+      "rho": 0.061,
+      "buckets": 8,
+      "n": 19156
+    },
+    "concrete_word_cnt": {
+      "rho": 0.062,
+      "buckets": 8,
+      "n": 19156
+    },
+    "sent_polarity": {
+      "rho": 0.027,
+      "buckets": 6,
+      "n": 19156
+    },
+    "sent_strength": {
+      "rho": 0.025,
+      "buckets": 5,
+      "n": 19156
+    },
+    "rating_dev": {
+      "rho": 0.066,
+      "buckets": 8,
+      "n": 19156
+    },
+    "star": {
+      "rho": 0.06,
+      "buckets": 5,
+      "n": 19156
+    },
+    "log_price": {
+      "rho": 0.04,
+      "buckets": 8,
+      "n": 19156
+    },
+    "log_prod_review_cnt": {
+      "rho": -0.117,
+      "buckets": 8,
+      "n": 19156
+    },
+    "prod_avg_star": {
+      "rho": -0.035,
+      "buckets": 8,
+      "n": 19156
+    },
+    "review_rank_pct": {
+      "rho": 0.075,
+      "buckets": 8,
+      "n": 19156
+    },
+    "days_since_pub": {
+      "rho": 0.181,
+      "buckets": 8,
+      "n": 19156
+    },
+    "prev_gap_days": {
+      "rho": 0.264,
+      "buckets": 6,
+      "n": 19156
+    }
+  },
+  "label_motivation": {
+    "p_global": 0.8353,
+    "neg_rate_by_K": {
+      "1": 0.0272,
+      "2": 0.0051,
+      "5": 0.001,
+      "10": 0.0001,
+      "20": 0.0,
+      "50": 0.0
+    },
+    "pos_rate_by_K": {
+      "1": 0.7913,
+      "2": 0.799,
+      "5": 0.9592,
+      "10": 0.9897,
+      "20": 0.9967,
+      "50": 0.9996
+    }
+  },
+  "leakage": {
+    "n_cand": 39094,
+    "n_unique": 19156,
+    "max_repeat": 16,
+    "size_dist": {
+      "1个产品": 11069,
+      "2-3个": 5791,
+      "4-9个": 1865,
+      "10-15个": 426,
+      "≥16个": 5
+    }
+  }
+}

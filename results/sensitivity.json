@@ -1,0 +1,340 @@
+{
+  "base_cfg": {
+    "K": 2,
+    "q": [
+      0.3,
+      0.7
+    ],
+    "bins": "7档",
+    "min_vote": 2,
+    "dedup": "max_vote"
+  },
+  "bins": {
+    "5档": [
+      1,
+      2,
+      9,
+      49,
+      199,
+      "inf"
+    ],
+    "7档": [
+      1,
+      2,
+      4,
+      9,
+      19,
+      49,
+      199,
+      "inf"
+    ],
+    "9档": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      19,
+      49,
+      199,
+      "inf"
+    ]
+  },
+  "baseline_auc_full_reproduced": 0.8165,
+  "definition": "ΔAUC = AUC(内容+上下文) − AUC(仅内容)，衡量上下文/曝光贡献",
+  "note": "每组只变一个参数，其余固定为基准；LGBM 400树/lr=0.05/31叶，test_size=0.25，随机种子固定",
+  "groups": [
+    {
+      "name": "S1 平滑强度 K",
+      "rows": [
+        {
+          "tag": "K=1",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6328,
+          "auc_full": 0.8218,
+          "delta": 0.189,
+          "n_before_dedup": 39098,
+          "cfg": {
+            "K": 1,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "K=2 基准",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6292,
+          "auc_full": 0.8165,
+          "delta": 0.1873,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "K=5",
+          "n": 19158,
+          "pos_rate": 0.4633,
+          "auc_content": 0.6246,
+          "auc_full": 0.8204,
+          "delta": 0.1958,
+          "n_before_dedup": 39096,
+          "cfg": {
+            "K": 5,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        }
+      ]
+    },
+    {
+      "name": "S2 档内分位",
+      "rows": [
+        {
+          "tag": "20/80",
+          "n": 15771,
+          "pos_rate": 0.5141,
+          "auc_content": 0.6494,
+          "auc_full": 0.8488,
+          "delta": 0.1993,
+          "n_before_dedup": 31867,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.2,
+              0.8
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "30/70 基准",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6292,
+          "auc_full": 0.8165,
+          "delta": 0.1873,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "40/60",
+          "n": 21660,
+          "pos_rate": 0.4935,
+          "auc_content": 0.6098,
+          "auc_full": 0.8044,
+          "delta": 0.1946,
+          "n_before_dedup": 45384,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.4,
+              0.6
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        }
+      ]
+    },
+    {
+      "name": "S3 分档数",
+      "rows": [
+        {
+          "tag": "5档",
+          "n": 18675,
+          "pos_rate": 0.4541,
+          "auc_content": 0.6348,
+          "auc_full": 0.8316,
+          "delta": 0.1969,
+          "n_before_dedup": 37951,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "5档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "7档 基准",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6292,
+          "auc_full": 0.8165,
+          "delta": 0.1873,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "9档",
+          "n": 20416,
+          "pos_rate": 0.4522,
+          "auc_content": 0.6104,
+          "auc_full": 0.8151,
+          "delta": 0.2047,
+          "n_before_dedup": 41997,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "9档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        }
+      ]
+    },
+    {
+      "name": "S4 最小票数",
+      "rows": [
+        {
+          "tag": "≥2 基准",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6292,
+          "auc_full": 0.8165,
+          "delta": 0.1873,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "≥3",
+          "n": 11315,
+          "pos_rate": 0.468,
+          "auc_content": 0.6513,
+          "auc_full": 0.8576,
+          "delta": 0.2063,
+          "n_before_dedup": 22741,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 3,
+            "dedup": "max_vote"
+          }
+        }
+      ]
+    },
+    {
+      "name": "S5 去重策略",
+      "rows": [
+        {
+          "tag": "保留最大票 基准",
+          "n": 19156,
+          "pos_rate": 0.4632,
+          "auc_content": 0.6292,
+          "auc_full": 0.8165,
+          "delta": 0.1873,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "max_vote"
+          }
+        },
+        {
+          "tag": "保留首条",
+          "n": 19156,
+          "pos_rate": 0.4637,
+          "auc_content": 0.6414,
+          "auc_full": 0.8273,
+          "delta": 0.1859,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "first"
+          }
+        },
+        {
+          "tag": "随机一条",
+          "n": 19156,
+          "pos_rate": 0.4636,
+          "auc_content": 0.6313,
+          "auc_full": 0.8208,
+          "delta": 0.1896,
+          "n_before_dedup": 39094,
+          "cfg": {
+            "K": 2,
+            "q": [
+              0.3,
+              0.7
+            ],
+            "bins": "7档",
+            "min_vote": 2,
+            "dedup": "random"
+          }
+        }
+      ]
+    }
+  ]
+}

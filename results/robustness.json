@@ -1,0 +1,219 @@
+{
+  "A_分组消融": [
+    {
+      "特征组": "① 文本详实度",
+      "累计特征数": 13,
+      "LightGBM_AUC": 0.5522,
+      "RandomForest_AUC": 0.5495,
+      "LightGBM增量": 0.0,
+      "随机森林增量": 0.0
+    },
+    {
+      "特征组": "② 内容相关性",
+      "累计特征数": 16,
+      "LightGBM_AUC": 0.5505,
+      "RandomForest_AUC": 0.5582,
+      "LightGBM增量": -0.0017,
+      "随机森林增量": 0.0087
+    },
+    {
+      "特征组": "③ 情感",
+      "累计特征数": 21,
+      "LightGBM_AUC": 0.5704,
+      "RandomForest_AUC": 0.5703,
+      "LightGBM增量": 0.0199,
+      "随机森林增量": 0.0121
+    },
+    {
+      "特征组": "④ 评分行为",
+      "累计特征数": 25,
+      "LightGBM_AUC": 0.6316,
+      "RandomForest_AUC": 0.6228,
+      "LightGBM增量": 0.0612,
+      "随机森林增量": 0.0525
+    },
+    {
+      "特征组": "⑤ 产品上下文",
+      "累计特征数": 28,
+      "LightGBM_AUC": 0.7838,
+      "RandomForest_AUC": 0.7621,
+      "LightGBM增量": 0.1522,
+      "随机森林增量": 0.1393
+    },
+    {
+      "特征组": "⑥ 时间/曝光代理",
+      "累计特征数": 35,
+      "LightGBM_AUC": 0.8192,
+      "RandomForest_AUC": 0.8062,
+      "LightGBM增量": 0.0354,
+      "随机森林增量": 0.0441
+    }
+  ],
+  "B_产品级切分": {
+    "纯内容特征(①-④)": {
+      "LightGBM_AUC": 0.6093,
+      "RandomForest_AUC": 0.5998
+    },
+    "全特征(①-⑥)": {
+      "LightGBM_AUC": 0.7869,
+      "RandomForest_AUC": 0.7857
+    }
+  },
+  "C_产品内去均值": {
+    "未去均值AUC": 0.6316,
+    "去均值后AUC": 0.7621
+  },
+  "D_产品内秩相关": {
+    "char_len": 0.0192,
+    "word_len": 0.0178,
+    "info_density": 0.026,
+    "aspect_hit_cnt": 0.0314,
+    "concrete_word_cnt": 0.0426,
+    "sent_polarity": 0.0737,
+    "rating_dev_abs": -0.0732,
+    "days_since_pub": -0.0404,
+    "log_prod_review_cnt": NaN
+  },
+  "6_泄漏对照矩阵": {
+    "raw+random": {
+      "LogisticRegression": 0.6832,
+      "RandomForest": 0.9554,
+      "LightGBM": 0.9245
+    },
+    "raw+text_group": {
+      "LogisticRegression": 0.677,
+      "RandomForest": 0.8311,
+      "LightGBM": 0.8414
+    },
+    "raw+product_group": {
+      "LogisticRegression": 0.6572,
+      "RandomForest": 0.9467,
+      "LightGBM": 0.9058
+    },
+    "dedup+random": {
+      "LogisticRegression": 0.6744,
+      "RandomForest": 0.8062,
+      "LightGBM": 0.8192
+    },
+    "dedup+text_group": {
+      "LogisticRegression": 0.675,
+      "RandomForest": 0.8085,
+      "LightGBM": 0.8252
+    },
+    "dedup+product_group": {
+      "LogisticRegression": 0.6742,
+      "RandomForest": 0.7857,
+      "LightGBM": 0.7869
+    }
+  },
+  "6_泄漏对照明细": [
+    {
+      "数据版本": "raw",
+      "切分方式": "random",
+      "模型": "LogisticRegression",
+      "AUC": 0.6832
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "random",
+      "模型": "RandomForest",
+      "AUC": 0.9554
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "random",
+      "模型": "LightGBM",
+      "AUC": 0.9245
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "text_group",
+      "模型": "LogisticRegression",
+      "AUC": 0.677
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "text_group",
+      "模型": "RandomForest",
+      "AUC": 0.8311
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "text_group",
+      "模型": "LightGBM",
+      "AUC": 0.8414
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "product_group",
+      "模型": "LogisticRegression",
+      "AUC": 0.6572
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "product_group",
+      "模型": "RandomForest",
+      "AUC": 0.9467
+    },
+    {
+      "数据版本": "raw",
+      "切分方式": "product_group",
+      "模型": "LightGBM",
+      "AUC": 0.9058
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "random",
+      "模型": "LogisticRegression",
+      "AUC": 0.6744
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "random",
+      "模型": "RandomForest",
+      "AUC": 0.8062
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "random",
+      "模型": "LightGBM",
+      "AUC": 0.8192
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "text_group",
+      "模型": "LogisticRegression",
+      "AUC": 0.675
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "text_group",
+      "模型": "RandomForest",
+      "AUC": 0.8085
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "text_group",
+      "模型": "LightGBM",
+      "AUC": 0.8252
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "product_group",
+      "模型": "LogisticRegression",
+      "AUC": 0.6742
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "product_group",
+      "模型": "RandomForest",
+      "AUC": 0.7857
+    },
+    {
+      "数据版本": "dedup",
+      "切分方式": "product_group",
+      "模型": "LightGBM",
+      "AUC": 0.7869
+    }
+  ]
+}

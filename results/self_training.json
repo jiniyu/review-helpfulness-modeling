@@ -1,0 +1,36 @@
+{
+  "auc_base": 0.8192,
+  "gold_n": 19156,
+  "unlab_used": 60000,
+  "test_n": 4789,
+  "sweep": [
+    {
+      "tau": 0.6,
+      "n_pseudo": 45563,
+      "n_pos": 28280,
+      "n_neg": 17283,
+      "auc_self": 0.8015
+    },
+    {
+      "tau": 0.7,
+      "n_pseudo": 30292,
+      "n_pos": 18585,
+      "n_neg": 11707,
+      "auc_self": 0.8041
+    },
+    {
+      "tau": 0.8,
+      "n_pseudo": 15628,
+      "n_pos": 8841,
+      "n_neg": 6787,
+      "auc_self": 0.8107
+    },
+    {
+      "tau": 0.9,
+      "n_pseudo": 4967,
+      "n_pos": 2608,
+      "n_neg": 2359,
+      "auc_self": 0.8133
+    }
+  ]
+}

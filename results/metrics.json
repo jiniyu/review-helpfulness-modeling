@@ -1,0 +1,248 @@
+{
+  "样本构成": {
+    "原始评论总数": 359540,
+    "有投票评论数": 95675,
+    "有投票占比": 0.2661,
+    "无投票评论数(不参与建模/不补标签)": 263865,
+    "二分类样本_去重前": 39094,
+    "二分类样本_去重后": 19156,
+    "唯一正文数": 19156,
+    "正类占比": 0.4632
+  },
+  "标签参数": {
+    "全局先验p": 0.8353,
+    "贝叶斯平滑K": 2,
+    "最小投票门槛": 2,
+    "组内分位(正/负)": [
+      0.7,
+      0.3
+    ]
+  },
+  "分类结果": {
+    "A_内容特征": {
+      "n_train": 14367,
+      "n_test": 4789,
+      "metrics": {
+        "LogisticRegression": {
+          "AUC": 0.5873,
+          "Accuracy": 0.5632,
+          "F1": 0.5271,
+          "Precision": 0.5286,
+          "Recall": 0.5257,
+          "混淆矩阵": [
+            [
+              1531,
+              1040
+            ],
+            [
+              1052,
+              1166
+            ]
+          ]
+        },
+        "RandomForest": {
+          "AUC": 0.6228,
+          "Accuracy": 0.5905,
+          "F1": 0.5618,
+          "Precision": 0.5569,
+          "Recall": 0.5667,
+          "混淆矩阵": [
+            [
+              1571,
+              1000
+            ],
+            [
+              961,
+              1257
+            ]
+          ]
+        },
+        "LightGBM": {
+          "AUC": 0.6316,
+          "Accuracy": 0.5907,
+          "F1": 0.5421,
+          "Precision": 0.5626,
+          "Recall": 0.523,
+          "混淆矩阵": [
+            [
+              1669,
+              902
+            ],
+            [
+              1058,
+              1160
+            ]
+          ]
+        }
+      }
+    },
+    "B_内容+上下文": {
+      "n_train": 14367,
+      "n_test": 4789,
+      "metrics": {
+        "LogisticRegression": {
+          "AUC": 0.6744,
+          "Accuracy": 0.6285,
+          "F1": 0.5945,
+          "Precision": 0.6012,
+          "Recall": 0.5879,
+          "混淆矩阵": [
+            [
+              1706,
+              865
+            ],
+            [
+              914,
+              1304
+            ]
+          ]
+        },
+        "RandomForest": {
+          "AUC": 0.8062,
+          "Accuracy": 0.7229,
+          "F1": 0.7213,
+          "Precision": 0.6752,
+          "Recall": 0.7741,
+          "混淆矩阵": [
+            [
+              1745,
+              826
+            ],
+            [
+              501,
+              1717
+            ]
+          ]
+        },
+        "LightGBM": {
+          "AUC": 0.8192,
+          "Accuracy": 0.7356,
+          "F1": 0.726,
+          "Precision": 0.6982,
+          "Recall": 0.7561,
+          "混淆矩阵": [
+            [
+              1846,
+              725
+            ],
+            [
+              541,
+              1677
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "特征重要性_全模型": {
+    "log_price": 15669.805638670921,
+    "log_prod_review_cnt": 14781.606841564178,
+    "prev_gap_days": 13565.321795403957,
+    "days_since_pub": 10877.914548754692,
+    "review_rank_pct": 7578.1047052145,
+    "rating_dev": 6600.101639509201,
+    "prod_avg_star": 5074.033967375755,
+    "star": 3085.1368205547333,
+    "info_density": 2868.072750687599,
+    "avg_sent_len": 2771.081404566765,
+    "char_len": 2183.3279906511307,
+    "content_word_cnt": 1998.9489183425903,
+    "rating_dev_abs": 1910.4262510538101,
+    "title_char_len": 1757.7239819169044,
+    "word_len": 1594.6084121465683,
+    "pub_month": 1589.5973782539368,
+    "sent_polarity": 1351.7623299360275,
+    "title_body_overlap": 1287.1262043118477,
+    "digit_cnt": 1215.1203595399857,
+    "sent_strength": 1144.5919712781906,
+    "sent_cnt": 815.9515606164932,
+    "aspect_hit_cnt": 630.8049499988556,
+    "aspect_word_cnt": 618.9970198869705,
+    "exclaim_cnt": 510.4282016158104,
+    "neg_word_cnt": 437.8133296966553,
+    "pos_word_cnt": 422.64892172813416,
+    "sent_ambivalence": 309.52853202819824,
+    "concrete_word_cnt": 262.0979300737381,
+    "is_extreme_rating": 233.3400307893753,
+    "is_weekend": 212.33789134025574,
+    "pub_quarter": 98.61637926101685,
+    "sqrt_char_len": 96.39404010772705,
+    "pub_year": 81.88771033287048,
+    "has_question": 62.43729043006897,
+    "log_char_len": 0.0
+  },
+  "随机森林特征重要性_全模型": {
+    "log_price": 0.1093534591291497,
+    "prev_gap_days": 0.10346478307965984,
+    "log_prod_review_cnt": 0.08570711043367644,
+    "days_since_pub": 0.08230410053685823,
+    "review_rank_pct": 0.061266730181829876,
+    "rating_dev": 0.04555669470106609,
+    "prod_avg_star": 0.041576105563567924,
+    "rating_dev_abs": 0.034390270004051225,
+    "info_density": 0.03408489772788197,
+    "avg_sent_len": 0.029331293259829364,
+    "pub_year": 0.02783164209476916,
+    "char_len": 0.026988076798229184,
+    "sqrt_char_len": 0.026764661076928653,
+    "log_char_len": 0.02638579511697504,
+    "content_word_cnt": 0.025920895232954096,
+    "word_len": 0.0256718663893261,
+    "title_char_len": 0.02331613595422568,
+    "star": 0.022998423170651365,
+    "pub_month": 0.02228669874579141,
+    "sent_polarity": 0.016167535850198148,
+    "digit_cnt": 0.015309825847910193,
+    "title_body_overlap": 0.015033222328704262,
+    "sent_strength": 0.014509840237572081,
+    "sent_cnt": 0.01207971932333913,
+    "aspect_word_cnt": 0.01116767818498244,
+    "pub_quarter": 0.010420755474922912,
+    "aspect_hit_cnt": 0.010039258118568659,
+    "pos_word_cnt": 0.00818028112552603,
+    "neg_word_cnt": 0.006546260523211398,
+    "sent_ambivalence": 0.006363327525483269,
+    "exclaim_cnt": 0.0061508654102863216,
+    "is_extreme_rating": 0.005266861020062329,
+    "is_weekend": 0.003874273750789716,
+    "concrete_word_cnt": 0.0024549558180138264,
+    "has_question": 0.0012357002630079283
+  },
+  "RF与LGBM排名一致性": {
+    "Spearman": 1.0,
+    "Top10交集数": 9,
+    "Top10": {
+      "LightGBM": [
+        "log_price",
+        "log_prod_review_cnt",
+        "prev_gap_days",
+        "days_since_pub",
+        "review_rank_pct",
+        "rating_dev",
+        "prod_avg_star",
+        "star",
+        "info_density",
+        "avg_sent_len"
+      ],
+      "RandomForest": [
+        "log_price",
+        "prev_gap_days",
+        "log_prod_review_cnt",
+        "days_since_pub",
+        "review_rank_pct",
+        "rating_dev",
+        "prod_avg_star",
+        "rating_dev_abs",
+        "info_density",
+        "avg_sent_len"
+      ]
+    }
+  },
+  "回归结果": {
+    "n": 95675,
+    "RMSE": 0.1182,
+    "R2": 0.4464,
+    "Spearman": 0.5838,
+    "baseline_RMSE": 0.1589
+  }
+}
