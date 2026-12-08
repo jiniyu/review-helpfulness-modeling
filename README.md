@@ -10,6 +10,7 @@
 ├── docs/
 │   ├── DATA.md
 │   └── METHODOLOGY.md   # 完整建模报告（含结论与图表说明）
+├── data/sample/            # 随仓库附带的练习数据与在线预览
 └── requirements.txt
 ```
 
@@ -17,7 +18,25 @@
 
 脚本按相对路径读取项目根下的 `网络评论原始数据(1).xlsx`（常量见 `src/config_lexicon.py`、`src/find_duplicates.py`）；部分脚本以 `BASE = "."` 定位项目根，请**在项目根目录运行**。
 
-> **本仓库不附带任何原始数据、密钥或个人身份信息。** 数据来源、字段口径、获取方式与处理说明见 [`docs/DATA.md`](docs/DATA.md)。
+> **随仓库附带的练习数据已脱敏、合成或来自公开数据集，不含任何个人身份信息、密钥或隐私内容。** 数据来源、字段含义、文件格式与注意事项见 [`docs/DATA.md`](docs/DATA.md)，下载入口见下方「练习数据」。
+
+## 练习数据 · 查看 / 下载
+
+本仓库附带可直接用于练习的数据。在 GitHub 上点开 CSV 可**在线查看表格**，进入文件详情页后用 `Raw` 或 `Download` **下载**；也可以 `git clone` 整个仓库一次性取回。
+
+| 文件 | 格式 | 规模 | 大小 | 性质 |
+|---|---|---|---|---|
+| [`data/sample/review_preview_200.csv`](data/sample/review_preview_200.csv) | CSV | 200 行 × 11 列 | 54 KB | 在线预览（前 200 行） |
+| [`data/sample/网络评论原始数据(1).xlsx`](data/sample/网络评论原始数据(1).xlsx) | XLSX | 600 行 × 11 列 | 49 KB | 合成样本（非真实评论） |
+
+清单与合规说明见 [`data/sample/README.md`](data/sample/README.md)，完整字段字典见 [`docs/DATA.md`](docs/DATA.md)。
+
+### 放到脚本能读的位置
+
+```bash
+cp "data/sample/网络评论原始数据(1).xlsx" "./网络评论原始数据(1).xlsx"
+python src/review_helpfulness.py
+```
 
 ## 运行 / 使用
 
